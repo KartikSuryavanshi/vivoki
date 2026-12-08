@@ -1,22 +1,22 @@
 'use client'
 
 import { motion } from 'motion/react'
-import { BookOpen, Check, Lock, Mic, PlayCircle, Sparkles } from 'lucide-react'
+import { BookOpen, Mic, Quote, Sparkles } from 'lucide-react'
 import { AppWindow, Reveal, SectionHeading } from './primitives'
 import { cn } from '@/lib/utils'
 
 const modules = [
-  { title: 'Prompting with constraints', type: 'Story lesson', mins: 10, state: 'done' },
-  { title: 'Spotting hallucinated numbers', type: 'Micro-simulation', mins: 15, state: 'done' },
-  { title: 'Handling customer PII safely', type: 'Story lesson', mins: 12, state: 'active', progress: 60 },
-  { title: 'Data audit sandbox', type: 'Sandbox', mins: 20, state: 'locked' },
-  { title: 'Security & Risk re-check', type: 'Assessment', mins: 15, state: 'locked' },
+  { title: 'AI is a writer, not a calculator', state: 'done' },
+  { title: 'When to trust AI (and when not to)', state: 'active' },
+  { title: 'Handling customer PII safely', state: 'locked' },
+  { title: 'The 3-question source check', state: 'locked' },
+  { title: 'Security & Risk re-check', state: 'locked' },
 ]
 
 const chat = [
-  { who: 'tutor', text: 'Maya pasted a client spreadsheet into a public chatbot. What went wrong?' },
-  { who: 'me', text: 'She shared personal data with a tool that may retain it.' },
-  { who: 'tutor', text: 'Right. What should she have done first? Try answering out loud.' },
+  { who: 'tutor', text: 'Hi Alex! If your team wants to summarize customer feedback using AI, what is the first thing you should do to protect privacy?' },
+  { who: 'me', text: 'Remove names, emails and phone numbers before the data goes anywhere near the tool.' },
+  { who: 'tutor', text: 'Exactly — Maya learned that the hard way. Now try it yourself in the data-audit sandbox.' },
 ]
 
 export function LearnSection() {
@@ -27,22 +27,22 @@ export function LearnSection() {
           align="center"
           eyebrow="03 · Learn & improve"
           title="Every gap becomes a personal learning path."
-          description="An AI tutor coaches by voice or text, while adaptive curriculum targets exactly what the assessment uncovered."
+          description="Story lessons follow Maya and Alex through real office problems — then an AI tutor coaches you by voice until the skill actually sticks."
         />
 
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-[1.1fr_0.9fr]">
           <Reveal>
-            <AppWindow title="app.vivoki.ai/learn/security-and-risk" bodyClassName="p-4 md:p-6">
+            <AppWindow title="app.vivoki.ai/learn/when-to-trust-ai" bodyClassName="p-4 md:p-6">
               <div className="flex flex-wrap items-end justify-between gap-3">
                 <div>
-                  <p className="text-[11px] font-bold uppercase tracking-wider text-primary">Learning path · Assigned from gap</p>
-                  <p className="font-heading text-xl font-bold text-ink">Security & Risk → Advanced</p>
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-primary">Course library · Story lesson</p>
+                  <p className="font-heading text-xl font-bold text-ink">When to Trust AI (and When Not To)</p>
                 </div>
                 <div className="text-right">
                   <p className="font-heading text-2xl font-bold text-ink">
-                    2<span className="text-sm text-muted-foreground">/5</span>
+                    3<span className="text-sm text-muted-foreground">/5</span>
                   </p>
-                  <p className="text-[11px] text-muted-foreground">modules complete</p>
+                  <p className="text-[11px] text-muted-foreground">modules · 10-min read</p>
                 </div>
               </div>
               <div className="mt-4 flex gap-1">
@@ -53,49 +53,40 @@ export function LearnSection() {
                   />
                 ))}
               </div>
-              <ul className="mt-5 flex flex-col gap-2">
-                {modules.map((m, i) => (
-                  <motion.li
-                    key={m.title}
-                    initial={{ opacity: 0, x: -12 }}
-                    whileInView={{ opacity: 1, x: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: i * 0.08 }}
-                    className={cn(
-                      'flex items-center gap-3 rounded-xl border p-3',
-                      m.state === 'active' ? 'border-primary bg-tint/60' : 'border-border',
-                    )}
-                  >
-                    <span
-                      className={cn(
-                        'grid size-9 shrink-0 place-items-center rounded-lg',
-                        m.state === 'done' && 'bg-primary text-primary-foreground',
-                        m.state === 'active' && 'bg-ink text-cyan',
-                        m.state === 'locked' && 'bg-muted text-muted-foreground',
-                      )}
-                    >
-                      {m.state === 'done' ? <Check className="size-4" /> : m.state === 'active' ? <PlayCircle className="size-4" /> : <Lock className="size-4" />}
-                    </span>
-                    <div className="min-w-0 flex-1">
-                      <p className={cn('truncate text-sm font-semibold', m.state === 'locked' ? 'text-muted-foreground' : 'text-ink')}>{m.title}</p>
-                      <p className="text-[11px] text-muted-foreground">
-                        {m.type} · {m.mins} min
-                      </p>
-                      {m.progress && (
-                        <div className="mt-1.5 h-1 rounded-full bg-card">
-                          <motion.div
-                            className="h-full rounded-full bg-primary"
-                            initial={{ width: 0 }}
-                            whileInView={{ width: `${m.progress}%` }}
-                            viewport={{ once: true }}
-                            transition={{ duration: 1, delay: 0.4 }}
-                          />
-                        </div>
-                      )}
-                    </div>
-                  </motion.li>
-                ))}
-              </ul>
+
+              <div className="mt-5 rounded-2xl border border-border p-4">
+                <div className="flex items-center gap-3">
+                  <span className="grid size-10 shrink-0 place-items-center rounded-full bg-ink font-heading text-sm font-bold text-cyan">M</span>
+                  <div className="min-w-0">
+                    <p className="font-heading text-sm font-bold text-ink">Maya&apos;s Office Challenge</p>
+                    <p className="text-[11px] text-muted-foreground">Finance &amp; Reporting Lead</p>
+                  </div>
+                  <Quote className="ml-auto size-4 shrink-0 text-border" />
+                </div>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                  Maya&apos;s manager asks her to use an AI assistant to explain why quarterly profits dropped. AI is great at
+                  drafting and summarizing — but it can make subtle numerical errors. Here is how she double-checks the data
+                  before the report reaches executives.
+                </p>
+              </div>
+
+              <div className="mt-4 rounded-2xl bg-tint p-4">
+                <div className="flex items-center gap-2">
+                  <Sparkles className="size-4 text-primary" />
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-primary">Quick rule of thumb</p>
+                </div>
+                <p className="mt-2 text-sm font-semibold leading-relaxed text-ink">
+                  AI is a writer, not a calculator — always double-check math, dates and budget totals yourself.
+                </p>
+                <div className="mt-3 grid gap-2 sm:grid-cols-2">
+                  <p className="rounded-lg bg-card p-2.5 text-[11px] leading-relaxed text-muted-foreground">
+                    <span className="font-semibold text-ink">Good for:</span> summarizing notes, drafting emails.
+                  </p>
+                  <p className="rounded-lg bg-card p-2.5 text-[11px] leading-relaxed text-muted-foreground">
+                    <span className="font-semibold text-ink">Bad for:</span> adding up accounts without human review.
+                  </p>
+                </div>
+              </div>
             </AppWindow>
           </Reveal>
 
@@ -107,7 +98,7 @@ export function LearnSection() {
                 </span>
                 <div className="min-w-0">
                   <p className="font-heading text-sm font-bold">Vivoki Tutor</p>
-                  <p className="truncate text-[11px] text-ink-foreground/60">Lesson 3 · Handling customer PII</p>
+                  <p className="truncate text-[11px] text-ink-foreground/60">Lesson 3 · When to trust AI</p>
                 </div>
                 <span className="ml-auto shrink-0 rounded-full bg-cyan/15 px-2.5 py-1 text-[10px] font-bold text-cyan">7-day streak</span>
               </div>
@@ -134,11 +125,11 @@ export function LearnSection() {
                   transition={{ delay: 1.9 }}
                   className="flex items-center gap-2 rounded-xl bg-ink-foreground/5 p-2.5 text-[11px] text-ink-foreground/70"
                 >
-                  <BookOpen className="size-3.5 text-cyan" /> Related: Grievance & data policy, §3
+                  <BookOpen className="size-3.5 shrink-0 text-cyan" /> Related: Grievance &amp; data policy, §3
                 </motion.div>
               </div>
               <div className="flex items-center gap-3 rounded-2xl border border-ink-foreground/10 bg-ink-foreground/5 p-2.5">
-                <span className="grid size-9 place-items-center rounded-full bg-cyan text-ink">
+                <span className="grid size-9 shrink-0 place-items-center rounded-full bg-cyan text-ink">
                   <Mic className="size-4" />
                 </span>
                 <div className="flex h-6 flex-1 items-center gap-0.5 overflow-hidden" aria-hidden="true">

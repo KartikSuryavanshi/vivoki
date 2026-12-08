@@ -7,10 +7,13 @@ import { Logo } from './logo'
 import { cn } from '@/lib/utils'
 
 const links = [
+  { href: '#need', label: 'Why Vivoki' },
   { href: '#assess', label: 'Assess' },
   { href: '#practice', label: 'Practice' },
   { href: '#learn', label: 'Learn' },
   { href: '#evaluate', label: 'Evaluate' },
+  { href: '#teams', label: 'Teams' },
+  { href: '#pricing', label: 'Pricing' },
 ]
 
 export function SiteHeader() {
@@ -33,19 +36,19 @@ export function SiteHeader() {
         <a href="#top" aria-label="Vivoki home">
           <Logo />
         </a>
-        <nav aria-label="Primary" className="hidden items-center gap-1 md:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-0.5 lg:flex">
           {links.map((l) => (
             <a
               key={l.href}
               href={l.href}
-              className="rounded-lg px-3.5 py-2 text-sm font-medium text-ink/80 transition-colors hover:bg-tint hover:text-ink"
+              className="rounded-lg px-3 py-2 text-sm font-medium text-ink/80 transition-colors hover:bg-tint hover:text-ink"
             >
               {l.label}
             </a>
           ))}
         </nav>
-        <div className="hidden items-center gap-2 md:flex">
-          <a href="#cta" className="rounded-lg px-3.5 py-2 text-sm font-semibold text-ink hover:bg-tint">
+        <div className="hidden items-center gap-2 lg:flex">
+          <a href="#cta" className="hidden rounded-lg px-3.5 py-2 text-sm font-semibold text-ink hover:bg-tint xl:inline-flex">
             Sign in
           </a>
           <a
@@ -57,7 +60,7 @@ export function SiteHeader() {
         </div>
         <button
           type="button"
-          className="grid size-10 place-items-center rounded-lg text-ink md:hidden"
+          className="grid size-10 place-items-center rounded-lg text-ink lg:hidden"
           aria-label={open ? 'Close menu' : 'Open menu'}
           aria-expanded={open}
           onClick={() => setOpen((o) => !o)}
@@ -68,7 +71,7 @@ export function SiteHeader() {
       {open && (
         <nav
           aria-label="Mobile"
-          className="mx-auto mt-2 flex max-w-6xl flex-col gap-1 rounded-2xl border border-border bg-card p-3 shadow-lg md:hidden"
+          className="mx-auto mt-2 flex max-w-6xl flex-col gap-1 rounded-2xl border border-border bg-card p-3 shadow-lg lg:hidden"
         >
           {links.map((l) => (
             <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="rounded-lg px-3 py-2.5 font-medium text-ink hover:bg-tint">
