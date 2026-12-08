@@ -21,7 +21,7 @@ export function EvaluateSection() {
   return (
     <section id="evaluate" className="scroll-mt-24 bg-tint/50 py-20 md:py-28">
       <div className="mx-auto flex max-w-6xl flex-col gap-12 px-5">
-        <div className="grid items-end gap-6 lg:grid-cols-2">
+        <div className="grid grid-cols-1 items-end gap-6 lg:grid-cols-2">
           <SectionHeading
             eyebrow="04 · Intelligent evaluation"
             title="Interview, evaluate and report — automatically."
@@ -29,7 +29,7 @@ export function EvaluateSection() {
           />
         </div>
 
-        <div className="grid gap-5 lg:grid-cols-2">
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
           <Reveal>
             <AppWindow title="interview.vivoki.ai/session/ops-analyst" bodyClassName="flex flex-col gap-4 p-4 md:p-5">
               <div className="relative overflow-hidden rounded-xl">
@@ -46,7 +46,7 @@ export function EvaluateSection() {
                   </span>
                   <span className="rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-semibold text-ink-foreground backdrop-blur">Q4 of 8</span>
                 </div>
-                <div className="absolute bottom-3 right-3 flex w-40 items-center gap-2 rounded-xl bg-ink/85 p-2.5 text-ink-foreground backdrop-blur">
+                <div className="absolute bottom-3 right-3 hidden w-40 items-center gap-2 rounded-xl bg-ink/85 p-2.5 text-ink-foreground backdrop-blur sm:flex">
                   <span className="grid size-8 shrink-0 place-items-center rounded-lg bg-primary">
                     <Sparkles className="size-4" />
                   </span>
@@ -133,7 +133,7 @@ export function EvaluateSection() {
                   <span className="font-semibold">Verified certificate issued</span>
                   <span className="text-ink-foreground/60"> · shareable link</span>
                 </p>
-                <span className="ml-auto font-mono text-[10px] text-ink-foreground/50">VK-84-2291</span>
+                <span className="ml-auto font-mono text-[10px] text-ink-foreground/50">VVK-2026-CERT-9041</span>
               </div>
             </AppWindow>
           </Reveal>

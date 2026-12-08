@@ -77,7 +77,7 @@ export function PracticeSection() {
         </div>
 
         <Reveal delay={0.15}>
-          <div className="grid gap-4 lg:grid-cols-[1fr_280px]">
+          <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_280px]">
             <div className="overflow-hidden rounded-2xl border border-ink-foreground/10 bg-card text-card-foreground shadow-2xl shadow-primary/10">
               <div className="flex items-center gap-3 border-b border-border bg-muted/60 px-4 py-2.5">
                 <div className="flex gap-1.5" aria-hidden="true">
@@ -85,7 +85,7 @@ export function PracticeSection() {
                   <span className="size-2.5 rounded-full bg-border" />
                   <span className="size-2.5 rounded-full bg-border" />
                 </div>
-                <span className="truncate rounded-md bg-card px-2.5 py-0.5 font-mono text-[11px] text-muted-foreground">{env.url}</span>
+                <span className="min-w-0 truncate rounded-md bg-card px-2.5 py-0.5 font-mono text-[11px] text-muted-foreground">{env.url}</span>
                 <span className="ml-auto hidden items-center gap-1.5 rounded-full bg-tint px-2.5 py-0.5 text-[11px] font-semibold text-primary sm:inline-flex">
                   <span className="size-1.5 animate-pulse rounded-full bg-primary" /> Recording actions
                 </span>

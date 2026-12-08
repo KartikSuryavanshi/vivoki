@@ -31,7 +31,7 @@ This repository contains the marketing site: a polished, animated, single-page N
 ### Prerequisites
 
 - Node.js 20+
-- npm (or pnpm)
+- npm 10+
 
 ### Install and run
 
@@ -41,8 +41,6 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-> Using pnpm instead? `pnpm install && pnpm dev`. Note that `package.json` currently pins `packageManager: pnpm@12.3.4`, which does not exist — if `pnpm` fails through Corepack, either use npm or update that field to a valid pnpm version.
 
 ### Available scripts
 
@@ -80,6 +78,8 @@ public/               # Icons, images and static assets
 
 The site is a standard Next.js app and deploys to [Vercel](https://vercel.com/new) with zero configuration. Build with `npm run build` and serve with `npm run start` on any Node host.
 
+Live deployment: https://vivoki-pi.vercel.app
+
 ## License
 
-All rights reserved. This project and its content are proprietary to Vivoki.
+Proprietary — see [LICENSE](./LICENSE). All rights reserved by Vivoki by IWIL Ignite.

@@ -12,7 +12,7 @@ export function HrSandbox() {
     { from: 'Legal', subject: 'Updated grievance policy v4', time: 'Mon', flag: false },
   ]
   return (
-    <div className="grid h-full md:grid-cols-[150px_220px_1fr]">
+    <div className="grid h-full grid-cols-1 md:grid-cols-[150px_220px_1fr]">
       <div className="hidden flex-col gap-1 border-r border-border p-3 text-xs md:flex">
         {[
           [Inbox, 'Inbox', '12'],
@@ -140,7 +140,7 @@ export function EngineeringSandbox() {
     { n: 48, t: '}' },
   ]
   return (
-    <div className="grid h-full md:grid-cols-[160px_1fr]">
+    <div className="grid h-full grid-cols-1 md:grid-cols-[160px_1fr]">
       <div className="hidden flex-col gap-1 border-r border-border p-3 font-mono text-[11px] text-muted-foreground md:flex">
         <p className="mb-1 text-[10px] font-sans font-bold uppercase tracking-wider">Explorer</p>
         {['src/', '  checkout/', '    format.ts', '    format.test.ts', '  api/', 'INCIDENT.md'].map((f) => (

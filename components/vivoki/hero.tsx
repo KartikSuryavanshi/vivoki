@@ -38,9 +38,8 @@ export function Hero() {
             <span className="absolute inline-flex size-full animate-ping rounded-full bg-cyan opacity-60" />
             <span className="relative inline-flex size-2 rounded-full bg-cyan" />
           </span>
-          The workforce capability platform
+          AI Skill Intelligence Platform
         </motion.span>
-
         <h1 className="mt-6 text-balance text-4xl font-bold leading-[1.05] tracking-tight text-ink sm:text-6xl md:text-7xl">
           <span className="sr-only">Assess skills, practice real work, and learn what&apos;s next — in one platform.</span>
           <span aria-hidden="true" className="flex flex-wrap justify-center gap-x-4">

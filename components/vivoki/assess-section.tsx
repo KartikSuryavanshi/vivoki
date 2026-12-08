@@ -3,9 +3,9 @@ import { AppWindow, Bar, Reveal, ScoreRing, SectionHeading } from './primitives'
 
 const domains = [
   { name: 'AI Foundations', value: 82, note: 'How AI works & its limits' },
-  { name: 'Functional AI', value: 76, note: 'Daily tasks & prompting' },
-  { name: 'Compliance & Ethics', value: 74, note: 'Copyright, bias & fair use' },
-  { name: 'Security & Risk', value: 80, note: 'Protecting data & privacy' },
+  { name: 'Functional AI', value: 76, note: 'Daily workplace tasks & prompts' },
+  { name: 'Compliance & Ethics', value: 74, note: 'Copyright, bias & fair use rules' },
+  { name: 'Security & Risk', value: 80, note: 'Protecting company data & privacy' },
 ]
 
 const rubric = [
@@ -18,7 +18,7 @@ const rubric = [
 export function AssessSection() {
   return (
     <section id="assess" className="scroll-mt-24 py-20 md:py-28">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 lg:grid-cols-[0.85fr_1.15fr]">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-5 lg:grid-cols-[0.85fr_1.15fr]">
         <div className="flex flex-col gap-8">
           <SectionHeading
             eyebrow="01 · Assess"

@@ -30,7 +30,7 @@ export function LearnSection() {
           description="An AI tutor coaches by voice or text, while adaptive curriculum targets exactly what the assessment uncovered."
         />
 
-        <div className="grid gap-5 lg:grid-cols-[1.1fr_0.9fr]">
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-[1.1fr_0.9fr]">
           <Reveal>
             <AppWindow title="app.vivoki.ai/learn/security-and-risk" bodyClassName="p-4 md:p-6">
               <div className="flex flex-wrap items-end justify-between gap-3">
@@ -100,16 +100,16 @@ export function LearnSection() {
           </Reveal>
 
           <Reveal delay={0.12}>
-            <AppWindow title="AI Tutor" dark className="h-full" bodyClassName="flex h-full flex-col gap-3 p-4 md:p-5">
+            <AppWindow title="AI Tutor" dark className="h-full" bodyClassName="flex flex-1 flex-col gap-3 p-4 md:p-5">
               <div className="flex items-center gap-3">
                 <span className="grid size-10 place-items-center rounded-xl bg-primary text-primary-foreground">
                   <Sparkles className="size-5" />
                 </span>
-                <div>
+                <div className="min-w-0">
                   <p className="font-heading text-sm font-bold">Vivoki Tutor</p>
-                  <p className="text-[11px] text-ink-foreground/60">Lesson 3 · Handling customer PII</p>
+                  <p className="truncate text-[11px] text-ink-foreground/60">Lesson 3 · Handling customer PII</p>
                 </div>
-                <span className="ml-auto rounded-full bg-cyan/15 px-2.5 py-1 text-[10px] font-bold text-cyan">7-day streak</span>
+                <span className="ml-auto shrink-0 rounded-full bg-cyan/15 px-2.5 py-1 text-[10px] font-bold text-cyan">7-day streak</span>
               </div>
               <div className="flex flex-1 flex-col gap-2.5 py-2">
                 {chat.map((c, i) => (
@@ -141,7 +141,7 @@ export function LearnSection() {
                 <span className="grid size-9 place-items-center rounded-full bg-cyan text-ink">
                   <Mic className="size-4" />
                 </span>
-                <div className="flex h-6 flex-1 items-center gap-0.5" aria-hidden="true">
+                <div className="flex h-6 flex-1 items-center gap-0.5 overflow-hidden" aria-hidden="true">
                   {Array.from({ length: 32 }).map((_, i) => (
                     <motion.span
                       key={i}

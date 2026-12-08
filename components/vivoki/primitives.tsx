@@ -44,7 +44,7 @@ export function AppWindow({
   return (
     <div
       className={cn(
-        'overflow-hidden rounded-2xl border shadow-[0_30px_80px_-30px_rgba(17,0,69,0.35)]',
+        'flex flex-col overflow-hidden rounded-2xl border shadow-[0_30px_80px_-30px_rgba(17,0,69,0.35)]',
         dark ? 'border-ink-foreground/10 bg-ink text-ink-foreground' : 'border-border bg-card',
         className,
       )}
@@ -62,7 +62,7 @@ export function AppWindow({
         </div>
         <span
           className={cn(
-            'truncate rounded-md px-2.5 py-0.5 font-mono text-[11px]',
+            'min-w-0 truncate rounded-md px-2.5 py-0.5 font-mono text-[11px]',
             dark ? 'bg-ink-foreground/10 text-ink-foreground/70' : 'bg-card text-muted-foreground',
           )}
         >

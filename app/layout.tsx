@@ -10,7 +10,6 @@ export const metadata: Metadata = {
   title: 'Vivoki — Assess, Practice & Learn in Real Workplace Environments',
   description:
     'Vivoki is the integrated capability platform: AI-powered assessments, interactive workplace sandboxes, AI interviewer, AI tutor and personalized learning paths — with evidence-based readiness reports.',
-  generator: 'v0.app',
   icons: {
     icon: [{ url: '/icon.svg', type: 'image/svg+xml' }],
   },

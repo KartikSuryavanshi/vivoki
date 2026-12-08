@@ -50,7 +50,7 @@ export function HeroStage({ index }: { index: number }) {
             initial={{ opacity: 0, y: 4 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -4 }}
-            className="truncate rounded-md bg-card px-2.5 py-0.5 font-mono text-[11px] text-muted-foreground"
+            className="min-w-0 truncate rounded-md bg-card px-2.5 py-0.5 font-mono text-[11px] text-muted-foreground"
           >
             {stages[index].url}
           </motion.span>
