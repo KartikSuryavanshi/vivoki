@@ -35,7 +35,7 @@ export function LearnSection() {
             <AppWindow title="app.vivoki.ai/learn/when-to-trust-ai" bodyClassName="p-4 md:p-6">
               <div className="flex flex-wrap items-end justify-between gap-3">
                 <div>
-                  <p className="text-[11px] font-bold uppercase tracking-wider text-primary">Course library · Story lesson</p>
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-primary">Personalized path · Story lesson</p>
                   <p className="font-heading text-xl font-bold text-ink">When to Trust AI (and When Not To)</p>
                 </div>
                 <div className="text-right">
@@ -53,6 +53,12 @@ export function LearnSection() {
                   />
                 ))}
               </div>
+              <p className="mt-3 flex items-start gap-2 text-[11px] leading-relaxed text-muted-foreground">
+                <Sparkles className="mt-0.5 size-3.5 shrink-0 text-primary" />
+                <span>
+                  Auto-assigned after your assessment to close the <span className="font-semibold text-ink">Security &amp; Risk</span> gap.
+                </span>
+              </p>
 
               <div className="mt-5 rounded-2xl border border-border p-4">
                 <div className="flex items-center gap-3">
