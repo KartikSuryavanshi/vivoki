@@ -2,16 +2,25 @@
 
 > Assess, practice and learn in real workplace environments.
 
+**Live demo:** https://vivoki-pi.vercel.app/
+
 Vivoki is a workforce capability platform. It measures what people actually know, watches how they perform inside realistic workplace sandboxes, and closes every gap with an AI tutor and personalized learning paths — backed by evidence-based readiness reports.
 
-This repository contains the marketing site: a polished, animated, single-page Next.js experience that walks through the four pillars of the product.
+This repository contains the marketing site: a polished, animated, single-page Next.js experience that walks through the complete product journey — from the workplace AI gap, through assessment, hands-on practice and learning, to intelligent evaluation, enterprise teams and pricing.
 
 ## Highlights
 
+- **Hero** — animated Assess / Practice / Learn showcase with realistic product UI mockups and dual CTAs.
+- **The need** — why knowledge, training and a single score are not the same as real capability.
+- **Workplace reality** — sourced stats on the current AI skills gap.
 - **01 · Assess** — competency assessments with a readiness index, competency breakdown and per-question evaluation preview.
 - **02 · Practice in real environments** — hands-on workplace sandboxes (HR workspace, finance app, engineering IDE) that capture real actions.
-- **03 · Learn & improve** — every skill gap turns into a personal learning path, complete with an AI tutor.
+- **03 · Learn & improve** — personalized learning paths and curriculum, complete with an AI tutor.
 - **04 · Intelligent evaluation** — automated AI interviews, scoring and candidate reports that issue verified certificates.
+- **Strategic pillars** — the four domains of everyday AI readiness: Foundational AI, Functional AI, Compliance & Ethics, Security & Risk.
+- **For teams & organizations** — cohort capability, precision learning, governance and LMS/SSO deployment.
+- **Pricing & FAQ** — individual and organization plans, plus common questions.
+- **Final CTA** — a strong closing call to experience the platform.
 
 ## Tech Stack
 
@@ -61,10 +70,16 @@ components/
   ui/                 # shadcn/ui primitives
   vivoki/             # Page sections and shared building blocks
     hero.tsx          # Animated hero with rotating stages
+    need-section.tsx  # The need — knowledge vs capability
+    reality-section.tsx # Workplace AI gap stats
     assess-section.tsx
     practice-section.tsx
     learn-section.tsx
     evaluate-section.tsx
+    pillars-section.tsx # Four AI-readiness domains
+    teams-section.tsx  # Enterprise teams & organizations
+    pricing-section.tsx
+    faq-section.tsx
     final-cta.tsx     # CTA + footer
     site-header.tsx   # Responsive navigation
     primitives.tsx    # AppWindow, ScoreRing, SectionHeader, etc.
@@ -78,7 +93,7 @@ public/               # Icons, images and static assets
 
 The site is a standard Next.js app and deploys to [Vercel](https://vercel.com/new) with zero configuration. Build with `npm run build` and serve with `npm run start` on any Node host.
 
-Live deployment: https://vivoki-pi.vercel.app
+Live deployment: [https://vivoki-pi.vercel.app/](https://vivoki-pi.vercel.app/)
 
 ## License
 
